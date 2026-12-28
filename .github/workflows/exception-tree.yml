@@ -2,7 +2,7 @@ name: Python Exception Heirarchy
 on:
   workflow_dispatch:
 jobs:
-  Exception Heirarchy:
+  Exception-Heirarchy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
