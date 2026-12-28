@@ -24,3 +24,17 @@ print("-----------------------------------")
 print("Exception")
 
 show_tree(Exception, max_depth=2)
+
+
+try:
+    with open("/etc/shadow", "r") as file:
+        print(file.read())
+
+except FileNotFoundError:
+    print("File not found!")
+
+except PermissionError:
+    print("Permission denied!")
+
+except OSError as error:
+    print(f"Other OS error: {error}")
